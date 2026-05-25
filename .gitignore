@@ -1,0 +1,23 @@
+# Environment files
+.env
+api/.env
+
+# Go build outputs
+api/main
+bin/
+*.exe
+*.test
+*.out
+
+# Redis and local data
+.data/
+data/
+*.rdb
+
+# IDE and OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
